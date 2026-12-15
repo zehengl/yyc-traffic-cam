@@ -1,4 +1,4 @@
 -r requirements.txt
 -r requirements-docs.txt
-jupyterlab==4.6.7
+jupyterlab==4.7.0
 pip-check-updates==0.29.0
